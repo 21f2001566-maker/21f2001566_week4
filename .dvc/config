@@ -1,0 +1,5 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = gs://21f2001566_week4
+    credentialpath = ../pelagic-quanta-474118-c1-25ea1a3f4495.json
